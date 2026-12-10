@@ -1,17 +1,19 @@
 ## Hi, I'm Anusha 👋
 
-### Senior Data Engineer | Data Integration | Cloud & Application Development
+### Senior Data Engineer | Data Integration | Analytics & Cloud
 
-I am a data engineer with experience across data integration, ETL development, cloud technologies, and application development. I build Angular user interfaces, connect frontend applications to backend APIs, and develop data workflows with IICS. My technology toolkit also includes Unix, AWS, and Amazon S3.
+I am a data engineer with experience spanning enterprise analytics, data integration, ETL, and application development. I develop solutions using **SAS Enterprise Guide (SAS EG)** and **Teradata**, build ETL workflows with **IICS**, and work with **AWS and Amazon S3**. I also build Angular user interfaces and connect them to backend APIs.
 
-I use GitHub Copilot to improve development productivity and bring AI-assisted practices into application and data engineering workflows. I enjoy turning complex data integration requirements into reliable, maintainable solutions with clear data quality and operational visibility.
+I have experience with **Azure CI/CD pipelines** and Git-based development workflows. I use GitHub Copilot to support AI-assisted development and enjoy bringing together data platforms, cloud services, and application technologies to deliver practical, maintainable solutions.
 
 ### What I work with
 
+- **Analytics & Data Platforms:** SAS Enterprise Guide (SAS EG), Teradata
 - **Data Engineering:** IICS, ETL, data integration, data quality
-- **Cloud:** AWS, Amazon S3
+- **Cloud & Storage:** AWS, Amazon S3, Azure
+- **CI/CD & Version Control:** Azure CI/CD pipelines, Git
 - **Application Development:** Angular, frontend UI, backend REST APIs
-- **Platforms & Tools:** Unix, Git, GitHub Copilot
+- **Tools:** Unix, GitHub Copilot
 
 ### Featured project
 
@@ -30,5 +32,5 @@ A portfolio project exploring a cloud-based dashboard for monitoring data integr
 
 ### Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anusha-k-995352108/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anusha-k-995352108/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HelloAnusha)
