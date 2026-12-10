@@ -1,33 +1,34 @@
 ## Hi, I'm Anusha 👋
 
-I’m building **DataBridge AI**, a portfolio project that brings data integration workflow monitoring and data quality visibility together in a cloud-based dashboard. It showcases how a responsive Angular interface can connect to Node.js APIs and AWS serverless services, alongside IICS ETL workflows and CI/CD practices.
+### Senior Data Engineer | Data Integration | Cloud & Application Development
 
-### 🌉 [DataBridge AI](https://github.com/HelloAnusha/databridge-ai)
+I am a data engineer with experience across data integration, ETL development, cloud technologies, and application development. I build Angular user interfaces, connect frontend applications to backend APIs, and develop data workflows with IICS. My technology toolkit also includes Unix, AWS, and Amazon S3.
 
-A monitoring dashboard concept for tracking data integration workflows, ETL activity, and data quality metrics.
+I use GitHub Copilot to improve development productivity and bring AI-assisted practices into application and data engineering workflows. I enjoy turning complex data integration requirements into reliable, maintainable solutions with clear data quality and operational visibility.
 
-- Monitor workflow status and surface integration issues
-- Visualize ETL activity and data quality metrics in a responsive dashboard
-- Connect frontend applications to REST APIs and serverless AWS services
-- Demonstrate cloud storage and API-based backend architecture
-- Highlight Git collaboration and continuous integration/deployment workflows
+### What I work with
 
-**Architecture:** Angular dashboard → API Gateway REST endpoints → AWS Lambda backend logic; Amazon S3 for monitoring artifacts and storage; IICS for ETL and data integration workflows.
+- **Data Engineering:** IICS, ETL, data integration, data quality
+- **Cloud:** AWS, Amazon S3
+- **Application Development:** Angular, frontend UI, backend REST APIs
+- **Platforms & Tools:** Unix, Git, GitHub Copilot
 
-**Technology stack**
+### Featured project
 
-`Angular` `TypeScript` `HTML` `CSS` `Node.js` `REST APIs` `AWS Lambda` `API Gateway` `Amazon S3` `IICS` `Git` `CI/CD`
+#### 🌉 [DataBridge AI](https://github.com/HelloAnusha/databridge-ai)
 
-### Skills demonstrated
+A portfolio project exploring a cloud-based dashboard for monitoring data integration workflows and data quality.
 
-- Angular UI development and responsive dashboard design
-- REST API integration and Node.js backend development
-- AWS serverless architecture, API Gateway, and S3
-- IICS ETL and data integration workflows
-- Git version control, feature branching, and CI/CD
+- Monitor workflow status and integration issues
+- Track ETL activity and data quality metrics
+- Explore Angular frontend integration with backend APIs
+- Demonstrate AWS serverless and S3 architecture
 
-> **Project status:** This repository is currently a portfolio starter. The frontend, Lambda functions, AWS infrastructure, and CI/CD configuration are planned implementation areas; the overview describes the project direction and architecture.
+**Technology stack:** `Angular` `Node.js` `REST APIs` `IICS` `AWS` `Amazon S3` `ETL` `GitHub Copilot`
+
+> This repository is a portfolio starter. Angular UI components, API and Lambda implementations, AWS infrastructure, and CI/CD configuration are planned areas for continued implementation.
 
 ### Connect
 
-[GitHub](https://github.com/HelloAnusha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anusha-k-995352108/) 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HelloAnusha)
